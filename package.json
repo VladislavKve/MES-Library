@@ -1,0 +1,13 @@
+{
+  "name": "dup5-mesh-capture",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture:knime": "node tools/capture_mesh_lesson.mjs",
+    "probe:videos": "node tools/probe_mesh_videos.mjs",
+    "probe:app-player": "node tools/probe_mesh_app_player.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

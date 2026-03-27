@@ -1,0 +1,27 @@
+node_modules/
+
+# Профиль Chromium/Chrome для МЭШ: cookies, локальное хранилище, сессия — никогда в репозиторий
+mesh-chrome-profile/
+
+# Пароли и токены (копируйте из .env.example)
+.env
+.env.local
+.env.*.local
+
+# Сессии полного захвата: lesson_manifest.json, видео, app_player — содержат URL урока (teacher_id, group_id)
+MES_material/**/session_*/
+
+# Локальные материалы урока: только README остаётся в индексе; снимки/тексты — у каждого пользователя свои
+MES_material/**
+!MES_material/
+!MES_material/README.md
+
+# Диагностические прогоны app_player
+analysis/mesh_app_player/run_*/
+
+# Отчёт probe:videos
+video_probe_report.json
+**/video_probe_report.json
+
+.cursor/
+.DS_Store
